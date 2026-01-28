@@ -72,6 +72,7 @@ main h2{
     height: 400px;
     object-fit: cover; /*enche o quadro sem distorcer a imagem*/
     padding: 5px;
+    border-radius: 15px;
 }
 aside{
     width: 400px;
@@ -96,6 +97,9 @@ footer{
     color: white;
     padding: 15px;
     margin-top: 20px;
+}
+footer p{
+    padding: 0px;
 }
 footer a{
     color: white;
